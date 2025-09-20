@@ -1,0 +1,347 @@
+/* Hero Section - Main Container */
+.hero-section {
+  overflow: hidden; /* Prevents icon overflow issues */
+}
+
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  height: 100vh;
+  padding: 0 50px;
+  background: #f3bd94; /* Warm background color */
+  margin-top: 0;
+  position: relative; /* For icon positioning */
+}
+
+/* Left Side - Content Card */
+.hero_content {
+  position: relative;
+  z-index: 1;
+  width: 45%;
+  background: #008080; /* Teal background */
+  padding: 40px;
+  border-radius: 10px;
+  margin-top: 0;
+  box-sizing: border-box;
+  box-shadow: 0 10px 30px rgba(0, 128, 128, 0.3); /* Subtle shadow for depth */
+}
+
+/* Typography */
+.hero_content h1 {
+  text-align: left;
+  font-size: 48px;
+  color: #fff;
+  margin: 0 0 10px 0;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.hero_content h2 {
+  text-align: left;
+  font-size: 28px;
+  color: #fff;
+  margin: 0 0 20px 0;
+  font-weight: 400;
+  opacity: 0.9;
+}
+
+/* Description Paragraph */
+.hero_content p {
+  font-size: 18px;
+  margin-top: 15px;
+  color: #e0f7fa; /* Light cyan for readability */
+  line-height: 1.6;
+  margin-bottom: 30px;
+  opacity: 0.95;
+}
+
+/* Call-to-Action Button */
+.hero_content button {
+  margin-top: 20px;
+  padding: 1rem 3rem;
+  border: none;
+  background: #000;
+  color: #fff;
+  font-weight: 600;
+  margin-left: 0;
+  cursor: pointer;
+  border-radius: 5px;
+  transition: all 0.3s ease;
+  font-size: 16px;
+  letter-spacing: 0.5px;
+}
+
+.hero_content button:hover {
+  background: #edc2a2;
+  box-shadow: 6px 6px #555;
+  color: #000;
+  transform: translate(-2px, -2px);
+}
+
+/* Right Side - Image Container */
+.hero_img {
+  position: relative;
+  width: 45%;
+  height: 80vh;
+  background: none;
+  margin-top: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero_img img {
+  width: 100%;
+  height: auto;
+  max-height: 70vh;
+  object-fit: cover;
+  border-radius: 15px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease;
+}
+
+.hero_img img:hover {
+  transform: scale(1.02);
+}
+
+/* Floating Icons Container */
+.icons {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* Individual Icon Styles and Animations */
+.icons .one {
+  position: absolute;
+  font-size: 26px;
+  color: #00ff00; /* Bright green */
+  left: 10%;
+  top: 20%;
+  animation: float-icon 3s ease-in-out infinite;
+}
+
+@keyframes float-icon {
+  0%, 100% {
+    transform: translateY(0) rotate(0deg);
+  }
+  50% {
+    transform: translateY(20px) rotate(180deg);
+  }
+}
+
+.icons .two {
+  position: absolute;
+  font-size: 26px;
+  left: 15%;
+  top: 60%;
+  animation: float-secondicon 4s ease-in-out infinite;
+  color: #00bfff; /* Blue for second icon */
+}
+
+@keyframes float-secondicon {
+  0%, 100% {
+    transform: translateX(0) rotate(0deg);
+  }
+  50% {
+    transform: translateX(-30px) rotate(-180deg);
+  }
+}
+
+.icons .three {
+  position: absolute;
+  top: 40%;
+  right: 10%;
+  font-size: 30px;
+  color: #32cd32; /* Lime green */
+  animation: float-thirdicon 4s ease-in-out infinite;
+}
+
+@keyframes float-thirdicon {
+  0%, 100% {
+    transform: translateX(0) rotate(0deg);
+  }
+  50% {
+    transform: translateX(30px) rotate(180deg);
+  }
+}
+
+.icons .four {
+  position: absolute;
+  top: 70%;
+  right: 5%;
+  font-size: 26px;
+  color: #ff69b4; /* Hot pink */
+  animation: float-fourthicon 3.5s ease-in-out infinite;
+}
+
+@keyframes float-fourthicon {
+  0%, 100% {
+    transform: translateY(0) scale(1);
+  }
+  50% {
+    transform: translateY(-15px) scale(1.1);
+  }
+}
+
+.icons .five {
+  position: absolute;
+  top: 80%;
+  left: 5%;
+  font-size: 26px;
+  color: #008080; /* Teal */
+  animation: float-fifthicon 5s ease-in-out infinite;
+}
+
+@keyframes float-fifthicon {
+  0%, 100% {
+    transform: translateX(0) rotate(0deg);
+  }
+  25% {
+    transform: translateX(-10px) rotate(-90deg);
+  }
+  75% {
+    transform: translateX(10px) rotate(90deg);
+  }
+}
+
+.icons .six {
+  position: absolute;
+  right: 15%;
+  top: 10%;
+  font-size: 26px;
+  color: #008080; /* Teal */
+  animation: float-sixthicon 4.5s ease-in-out infinite;
+}
+
+@keyframes float-sixthicon {
+  0%, 100% {
+    transform: translateY(0) scale(1);
+  }
+  50% {
+    transform: translateY(-25px) scale(1.2);
+  }
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .hero {
+    padding: 0 30px;
+  }
+  
+  .hero_content {
+    width: 50%;
+    padding: 30px;
+  }
+  
+  .hero_img {
+    width: 50%;
+  }
+  
+  .hero_content h1 {
+    font-size: 42px;
+  }
+  
+  .hero_content h2 {
+    font-size: 24px;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero {
+    flex-direction: column;
+    height: auto;
+    padding: 20px;
+    min-height: 100vh;
+  }
+  
+  .hero_content,
+  .hero_img {
+    width: 100%;
+    margin-bottom: 30px;
+  }
+  
+  .hero_content {
+    order: 2; /* Content appears after image on mobile */
+    text-align: center;
+    padding: 25px;
+  }
+  
+  .hero_img {
+    order: 1; /* Image appears first on mobile */
+    height: 50vh;
+    margin-bottom: 20px;
+  }
+  
+  .hero_content h1 {
+    font-size: 32px;
+    text-align: center;
+  }
+  
+  .hero_content h2 {
+    font-size: 20px;
+    text-align: center;
+  }
+  
+  .hero_content button {
+    margin: 20px auto 0;
+    display: block;
+  }
+  
+  /* Adjust icon positions for mobile */
+  .icons .one { left: 5%; top: 10%; font-size: 20px; }
+  .icons .two { left: 10%; top: 50%; font-size: 20px; }
+  .icons .three { right: 5%; top: 30%; font-size: 22px; }
+  .icons .four { right: 10%; top: 60%; font-size: 20px; }
+  .icons .five { left: 5%; top: 70%; font-size: 20px; }
+  .icons .six { right: 5%; top: 5%; font-size: 20px; }
+}
+
+@media (max-width: 480px) {
+  .hero_content {
+    padding: 20px;
+  }
+  
+  .hero_content h1 {
+    font-size: 28px;
+  }
+  
+  .hero_content p {
+    font-size: 16px;
+  }
+  
+  .hero_img img {
+    max-height: 60vh;
+  }
+}
+
+/* Smooth scrolling and transitions */
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Optional: Add entrance animation for the hero section */
+.hero {
+  animation: fadeInUp 1s ease-out;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
